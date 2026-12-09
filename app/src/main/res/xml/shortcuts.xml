@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="nfc" android:enabled="true"
+        android:icon="@mipmap/sc_nfc" android:shortcutShortLabel="@string/sc_nfc">
+        <intent android:action="it.scorciatoie.app.NFC"
+            android:targetPackage="it.scorciatoie.app"
+            android:targetClass="it.scorciatoie.app.AzioneActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="vibrazione" android:enabled="true"
+        android:icon="@mipmap/sc_vibrazione" android:shortcutShortLabel="@string/sc_vibrazione">
+        <intent android:action="it.scorciatoie.app.VIBRAZIONE"
+            android:targetPackage="it.scorciatoie.app"
+            android:targetClass="it.scorciatoie.app.AzioneActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="suoneria" android:enabled="true"
+        android:icon="@mipmap/sc_suoneria" android:shortcutShortLabel="@string/sc_suoneria">
+        <intent android:action="it.scorciatoie.app.SUONERIA"
+            android:targetPackage="it.scorciatoie.app"
+            android:targetClass="it.scorciatoie.app.AzioneActivity" />
+    </shortcut>
+</shortcuts>

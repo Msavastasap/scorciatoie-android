@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scorciatoie</string>
+    <string name="sc_nfc">NFC</string>
+    <string name="sc_vibrazione">Vibrazione</string>
+    <string name="sc_suoneria">Suoneria</string>
+    <string name="ok_vibrazione">Vibrazione attivata</string>
+    <string name="ok_suoneria">Suoneria al massimo</string>
+    <string name="serve_dnd">Con \"Non disturbare\" attivo serve l\'accesso: attivalo per Scorciatoie</string>
+    <string name="info">Tieni premuta l\'icona dell\'app per vedere le scorciatoie. Puoi anche trascinarle sulla schermata Home.</string>
+    <string name="dnd_concedi">Concedi accesso \"Non disturbare\" (facoltativo)</string>
+    <string name="dnd_ok">Accesso \"Non disturbare\" concesso</string>
+</resources>
